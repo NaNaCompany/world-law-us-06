@@ -15,7 +15,7 @@ def save(p,d):put(p,(json.dumps(d,ensure_ascii=False,indent=2)+'\n').encode())
 registry=load(ROOT/'content/documents.json');release=load(ROOT/'content/release.json');docs=load(ROOT/release['newCatalogPath'])['documents']
 snapshot=load(ROOT/release['previousMutableSnapshotPath']);parts=snapshot['aliases']['content/documents.json']['catalogs'];olddocs=[d for n in parts for d in load(ROOT/n)['documents']]
 assert len(docs)==1172 and len(olddocs)==955 and registry['documents']==olddocs+docs and registry['totalDocuments']==2127 and registry['distinctRetainedBodyHashes']==1781
-assert sha((ROOT/release['newCatalogPath']).read_bytes())==release['newCatalogSha256']=='dcb50947a64a630e98727ebf82d013e3a911de5451943b2563862949dc0e78e5'
+assert sha((ROOT/release['newCatalogPath']).read_bytes())==release['newCatalogSha256']=='94dc655b418127026bb477c670e701e49606d2c780eb50ec81138040ada250da'
 for name,digest in release['sourceTemplateHashes'].items():assert sha((ROOT/name).read_bytes())==digest
 assert sha((ROOT/'scripts/source_projection_us_title36.py').read_bytes())==release['newRendererSha256']
 assert sha((ROOT/'scripts/source_projection_us_title36-pins.json').read_bytes())==release['newPinsSha256']

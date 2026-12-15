@@ -20,7 +20,7 @@ assert docs==olddocs+newdocs and len(docs)==2127 and len(newdocs)==1172 and len(
 protected=load(ROOT/release['protectedManifestPath'])['files'];assert len(protected)==1942
 for n,r in protected.items():assert sha((ROOT/n).read_bytes())==r['sha256']
 previous=run_previous_public_assertions(ROOT,release);assert previous['passed'] and previous['htmlPages']==969 and previous['localLinks']==15442
-assert sha((ROOT/release['newCatalogPath']).read_bytes())==release['newCatalogSha256']=='dcb50947a64a630e98727ebf82d013e3a911de5451943b2563862949dc0e78e5'
+assert sha((ROOT/release['newCatalogPath']).read_bytes())==release['newCatalogSha256']=='94dc655b418127026bb477c670e701e49606d2c780eb50ec81138040ada250da'
 assert len({d['sourceIdentifier'] for d in docs})==2127 and len({d['retainedStatutoryBodySha256'] for d in docs})==1781
 for n in ['additions-catalog.json','document-manifest.json']:assert (ROOT/n).read_bytes()==(ROOT/'content/documents.json').read_bytes()
 for n,digest in release['sourceTemplateHashes'].items():assert sha((ROOT/n).read_bytes())==digest
