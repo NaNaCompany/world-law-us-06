@@ -1,28 +1,28 @@
 {
   "repository": "world-law-us-06",
   "counts": {
-    "distinctCodeSections": 2127,
-    "distinctSourceIdentifiers": 2127,
-    "sourceSnapshotRecords": 2127,
-    "sourceTitlePackages": 3,
-    "codeTitlePackages": 3,
+    "distinctCodeSections": 2305,
+    "distinctSourceIdentifiers": 2305,
+    "sourceSnapshotRecords": 2305,
+    "sourceTitlePackages": 4,
+    "codeTitlePackages": 4,
     "appendixPackages": 0,
     "compiledActSections": 0,
     "federalCourtRules": 0,
-    "localNormativeBodyDocuments": 2127,
-    "sourceExcerptDocuments": 0,
-    "tableExcerptDocuments": 0,
+    "localNormativeBodyDocuments": 2305,
+    "sourceExcerptDocuments": 5,
+    "tableExcerptDocuments": 5,
     "figureExcerptDocuments": 0,
-    "localLawDocuments": 2127,
-    "localHtmlPages": 2146,
-    "sitemapUrls": 2146,
-    "immutableReleaseSitemapURLs": 2139,
-    "noteContainedSectionsNotCounted": 172,
-    "emptyStatusOnlySourceBlocksNotCounted": 17,
+    "localLawDocuments": 2305,
+    "localHtmlPages": 2329,
+    "sitemapUrls": 2329,
+    "immutableReleaseSitemapURLs": 2321,
+    "noteContainedSectionsNotCounted": 175,
+    "emptyStatusOnlySourceBlocksNotCounted": 73,
     "ruleReferencePlaceholdersNotCounted": 0,
     "externalScheduleReferencesNotCounted": 0
   },
-  "asOf": "2026-12-15T09:34:03.748696+00:00",
+  "asOf": "2026-12-15T10:17:50.498091+00:00",
   "sourceFamily": "OLRC-USLM-mixed-positive-and-nonpositive-law-code-sections",
   "sourceFamilies": [
     "OLRC-USLM-nonpositive-law-code-sections",
@@ -73,10 +73,25 @@
       "compiledActSections": 0,
       "federalCourtRules": 0,
       "sitemapURLs": 1176
+    },
+    {
+      "base": "https://nanalab.kr/world-law-us-06/source-releases/us-title37-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-06/source-releases/us-title37-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title37-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title37-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title37-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title37-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 178,
+      "codeSectionSnapshots": 178,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 182
     }
   ],
-  "sourceScope": "2,127original English Code snapshots/1,781body wordings from Titles34,35and36. Preserve words,qualified hierarchy,source dates,credits,history,omission boundaries and distinct chapter/organisation referents. Positive-law codification and restatement do not date every current provision or prove distinct underlying Acts. Editorial notes/media omitted at marked positions;no missing wording reconstructed. No completeness,currentforce,humanreview,indexing orad-delivery certification.",
+  "sourceScope": "2,305original English Code snapshots/1,959body wordings from Titles34–37. Preserve source words,qualified hierarchy,dates,credits,history,omission boundaries and chapter/organisation referents. Codification,restatement and historical Act commencement with savings/suspension do not date every current provision or certify pay entitlements. Five pages are partial because seven normative tables are omitted at marked boundaries. No absent wording reconstructed. No completeness,currentforce,humanreview,indexing orad-delivery certification.",
   "humanLegalReview": false,
   "currentLegalForceCertified": false,
-  "newReleaseScope": "Official positive-law Title36Code snapshots. Actual XMLenacting note and bounded frontmatter Enacting Clause locate PublicLaw105-225section1,1998-08-12,112Stat1253. Section5restates earlier laws without substantive change,with later-law supersession,continuing-effect and savings conditions. This does not date every present provision or certify current force. Own101credit prints112Stat1254and no codification section;do not insert section1or replace that page with1253. All1172own bodies,headings and provided credits independently match officialHTML. Four initial403responses recovered by one ordinary same-URLretry each;all initial evidence preserved,no security bypass.1359SourceCredit display maps are comparison-only;source body,IDs,case,dashes,numbers,qualified hierarchy,attributes,parents,children,siblings and tails remain exact.1296physical sections:1172ownnonempty,1ownemptyrenumbered,123note-contained. Two retained item nodes remain exact.43243foreign XHTMLnodes are inside1068outermost excluded editorial-notes boundaries;none retained as statutory body. No normative media or literal original-source omission markers observed.34broad contexts/8sources and13narrow contexts are legislative licensing/mark/copyright/permit rules,not actual flags,buttons,insignia,marks,seals,art,patents,private works,contracts,licences,customer records or permissions. Government hosting and transferred copyright are not blanket reuse licences. Reuse only reviewed federal legislative wording and factual identification under17USC105/OLRC/GPOscope.66same-prose groups/411snapshots have distinct Codechapter or organisation contexts;preserve all referents,credits and reciprocal links. Underlying enactment genealogy is not certified;not66distinctActs or extra unique wording.1172snapshots/827bodyhashes and827wordings new to prior34396USdirectory,not national semantic uniqueness or wholeActcounts. Preserve history and source dates. Eligible enacted notes,German recovery and further countries remain. No completeness,currentforce,humanlegalreview,indexing or ad-delivery guarantees."
+  "newReleaseScope": "Official positive-law Title37Code snapshots. XMLenacting note and bounded official Enacting Clause locate PublicLaw87-649section1,1962-09-07,76Stat451. HistoricalActsection15general effective1962-11-01has observed inconsistent-law,savings,severability and suspended-status conditions. Section12restatement does not increase or decrease any person’s pay or allowances. Do not assign all current provisions one1962enactment/commencement or certify a payment entitlement. Own101initial1962credit prints76Stat451but no codification section1;do not insert it,while preserving later1974section1and all amendments. All178own bodies,headings and provided credits independently match officialHTML. All7excluded normative tables were independently compared and their exact source boundaries retained;5pages are partial text-only reproductions with source links. One initial403recovered after one ordinary same-URL/header retry;no security bypass or source normalization.1735SourceCredit display maps apply only to comparison copies. One exact ASCIIaddress alias preserves original302c–1number/ID/dash and was checked by actual own heading,body and credit.237physical sections:178ownnonempty,56ownempty(19repealed/37renumbered),3note-contained. No new retained structures,retained foreign nodes,inline repeal notices or literal original omission markers observed.8097foreign XHTMLnodes occur only inside71outer editorial-notes and7outer normative-table boundaries(notes6880/table1217descendants). Omit notes and media at actual positions;preserve all retained words,case,dashes,numbers,qualified hierarchy,attributes,parents,children,siblings and tails. Eight broad licensing contexts/3sources are statutory professional-licence/relocation/relicensing benefit conditions,not actual licences,permits,diplomas,private standards,course material,agreements or personal/clinical/student records. No underlying private works are copied or licensed;government hosting alone is not blanket permission. Reuse only reviewed federal legislative wording and factual identification under17USC105/OLRC/GPOscope.178source snapshots/178bodyhashes/178wordings new to prior35568USdirectory;not wholeActcounts,national semantic uniqueness or currentforce. Preserve all originals/history/source dates. Separately-enacted notes,German recovery and further countries remain. No completeness,humanlegalreview,indexing orad-delivery guarantees."
 }
