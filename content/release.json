@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "repository": "world-law-us-06",
+  "asOf": "2026-12-15T08:10:43.152213+00:00",
+  "codeTitle": 34,
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "positiveLawTitleMetadataObserved": false,
+  "newCatalogPath": "catalog-shards/us-title34-pl119-154-20261215.json",
+  "newCatalogSha256": "221d619ad5e18e68897081fabdaca8ed151f360720384bfdb1bccae8dd814ad7",
+  "newCatalogBytes": 11170967,
+  "newSourceReviewSha256": "908c1fd78e9a04d44966cc856970fd552eb9b769b87847db1a7172fe7c2f066c",
+  "newRendererSha256": "2fd1e0c065b81ff3bbd48d78c2f2aff3e48d35aa0b557a8d461331fcdc3e91f8",
+  "newPinsSha256": "cae1f137ad6248fe7e7b29212730b2afc93a9cdb94600357a8ce2be97aa90682",
+  "sourceTemplateHashes": {
+    "style.css": "c22e1e0253c57631f7924f0aae44ab48e616627b280a2f6db80f84146c796e9e",
+    "us-structured.css": "cb7d1453df256e82833eb327c86509f6d2cccab0780af0a683b29b3f059a4fc8",
+    "templates/page-prefix.tpl": "38c839f758cd83da8aa313f83c5ac7356b63d409cf2968660c72685b2fb3e220",
+    "templates/page-suffix.tpl": "ddd770fbbc06f53b03ceeb12d82457cb706a0c42bf155fd34036b82104e6ae92"
+  },
+  "initialRepositoryCommit": "6a6d42387faa641ac1f434c464848d7a723ca9c1",
+  "initialReadmePrefixSHA256": "cc01e56abf7b6e716315202b89f70d7db1957185368dd3020db03cad34c15200",
+  "initialReadmePrefixBytes": 84,
+  "sourceReleasePath": "source-releases/us-title34-pl119-154-20261215/",
+  "sourceSnapshots": 787,
+  "newCodeSections": 787,
+  "sourceBodyHashes": 786,
+  "newWordingsNotPreviouslyInUSDirectory": 786,
+  "privateSourceCorruptionChecks": 7870,
+  "sourceReuseScope": "Official non-positive-law Title34 Code snapshots, not certification of an enacted whole title or current individual legal operation. All787own bodies, headings and supplied legislative credits independently compared with official HTML.785bodies match directly;three exact factual repeal-reference display fields in20101and40701 use bounded comparison-only PubL dash maps. Original XML/rendered legal wording,IDs,case,numbers,qualified hierarchy,attributes,parents,children,siblings and tails remain unchanged.2070provided sourceCredit citation comparisons never normalize retained bodies. All71new structural containers and six shapes reviewed, including10287proviso preserving90days and actual2013dates. No normative tables,figures,formulas,foreign namespaces or source-original omission markers observed in eligible bodies.829physical sections accounted for:787nonemptyown,9emptystatus,33note-contained. One same-wording pair10447/10465 comprises distinct sections of the same baseAct90-351with different subchapter scopes/amendment histories, not two distinct baseActs or two unique wordings; preserve credits/context/peerlinks.787snapshots/786bodyhashes/786wordings new to prior33441USdirectory, not wholeActcounts or national semantic uniqueness.44broad and5narrow private-material contexts reviewed as legislative licensing/background-check/personal-identifier/anti-infringement/trade-secret reporting and subsequent-amendment cross-reference rules. No actual copyrighted works,private standards,reports,contracts,licences,records,personal identifiers,marks or secrets reproduced or licensed. Reuse only federal legislative wording/factual identification under17USC105/OLRC/GPOscope;governmenthostingalone is not permission for private works. Sourcecreation,release,retrieval,enactment,amendment and individual commencement stay distinct. Preserve originals/history;eligible enacted notes,German missing-body recovery and further countries remain. No completeness,currentforce,humanlegalreview,indexing or ad-delivery guarantee.",
+  "currentLegalForceCertified": false,
+  "humanLegalReview": false
+}

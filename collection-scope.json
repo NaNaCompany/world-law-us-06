@@ -1,0 +1,50 @@
+{
+  "repository": "world-law-us-06",
+  "counts": {
+    "distinctCodeSections": 787,
+    "distinctSourceIdentifiers": 787,
+    "sourceSnapshotRecords": 787,
+    "sourceTitlePackages": 1,
+    "codeTitlePackages": 1,
+    "appendixPackages": 0,
+    "compiledActSections": 0,
+    "federalCourtRules": 0,
+    "localNormativeBodyDocuments": 787,
+    "sourceExcerptDocuments": 0,
+    "tableExcerptDocuments": 0,
+    "figureExcerptDocuments": 0,
+    "localLawDocuments": 787,
+    "localHtmlPages": 796,
+    "sitemapUrls": 796,
+    "immutableReleaseSitemapURLs": 791,
+    "noteContainedSectionsNotCounted": 33,
+    "emptyStatusOnlySourceBlocksNotCounted": 9,
+    "ruleReferencePlaceholdersNotCounted": 0,
+    "externalScheduleReferencesNotCounted": 0
+  },
+  "asOf": "2026-12-15T08:10:43.152213+00:00",
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "sourceFamilies": [
+    "OLRC-USLM-nonpositive-law-code-sections"
+  ],
+  "immutableReleaseDirectories": [
+    {
+      "base": "https://nanalab.kr/world-law-us-06/source-releases/us-title34-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-06/source-releases/us-title34-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title34-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title34-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title34-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title34-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 787,
+      "codeSectionSnapshots": 787,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 791
+    }
+  ],
+  "sourceScope": "Official non-positive-law Title34 Code snapshots, not certification of an enacted whole title or current individual legal operation. All787own bodies, headings and supplied legislative credits independently compared with official HTML.785bodies match directly;three exact factual repeal-reference display fields in20101and40701 use bounded comparison-only PubL dash maps. Original XML/rendered legal wording,IDs,case,numbers,qualified hierarchy,attributes,parents,children,siblings and tails remain unchanged.2070provided sourceCredit citation comparisons never normalize retained bodies. All71new structural containers and six shapes reviewed, including10287proviso preserving90days and actual2013dates. No normative tables,figures,formulas,foreign namespaces or source-original omission markers observed in eligible bodies.829physical sections accounted for:787nonemptyown,9emptystatus,33note-contained. One same-wording pair10447/10465 comprises distinct sections of the same baseAct90-351with different subchapter scopes/amendment histories, not two distinct baseActs or two unique wordings; preserve credits/context/peerlinks.787snapshots/786bodyhashes/786wordings new to prior33441USdirectory, not wholeActcounts or national semantic uniqueness.44broad and5narrow private-material contexts reviewed as legislative licensing/background-check/personal-identifier/anti-infringement/trade-secret reporting and subsequent-amendment cross-reference rules. No actual copyrighted works,private standards,reports,contracts,licences,records,personal identifiers,marks or secrets reproduced or licensed. Reuse only federal legislative wording/factual identification under17USC105/OLRC/GPOscope;governmenthostingalone is not permission for private works. Sourcecreation,release,retrieval,enactment,amendment and individual commencement stay distinct. Preserve originals/history;eligible enacted notes,German missing-body recovery and further countries remain. No completeness,currentforce,humanlegalreview,indexing or ad-delivery guarantee.",
+  "humanLegalReview": false,
+  "currentLegalForceCertified": false
+}
